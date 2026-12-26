@@ -1,172 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
-
-
-    <title>aayad portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdellah Ayad, software developer</title>
+  <meta name="description" content="Abdellah Ayad, software developer from 1337 (42 Network) in Morocco. Fourteen projects, from a shell and an HTTP server to full-stack apps, each with a video.">
+  <meta name="theme-color" content="#060805">
+  <link rel="icon" href="169470623.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;600&family=Instrument+Serif:ital@1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body class="bg-ink font-sans text-base leading-relaxed text-snow antialiased">
 
-<body>
-    <nav>
-        <div class="left">
-            <a href="/">Abdellah Ayad</a>
+  <nav aria-label="Main" class="fixed top-4 left-1/2 z-20 flex -translate-x-1/2 items-center rounded-full border border-line bg-panel/85 p-1.5 text-sm whitespace-nowrap text-haze backdrop-blur-md">
+    <a href="#top" class="flex items-center gap-2 rounded-full px-3 py-2 font-medium text-snow sm:pr-5"><span class="max-sm:hidden">Abdellah Ayad</span><span class="sm:hidden" aria-hidden="true">AA</span><span class="sr-only sm:hidden">Abdellah Ayad</span></a>
+    <a href="#about" class="rounded-full px-3 py-2 hover:text-snow sm:px-4">About</a>
+    <a href="#work" class="rounded-full px-3 py-2 hover:text-snow sm:px-4">Work</a>
+    <a href="#experience" class="rounded-full px-3 py-2 hover:text-snow sm:px-4">Experience</a>
+    <a href="#contact" class="rounded-full bg-snow px-4 py-2 font-medium text-ink hover:bg-white">Let's talk</a>
+  </nav>
+
+  <main>
+    <section id="top" class="relative overflow-hidden">
+      <canvas id="letters" aria-hidden="true" class="absolute inset-0 size-full"></canvas>
+      <div class="mx-auto max-w-[76rem] px-5 sm:px-8 pointer-events-none relative flex min-h-svh flex-col pt-24 pb-10">
+        <div class="label flex flex-wrap justify-between gap-x-6">
+          <p>Software developer, 1337</p>
+          <p>Morocco <span id="clock"></span></p>
         </div>
-        <div class="right">
-            <a href="https://github.com/abdellahayad" target="_blank">
-                <i class="fa-brands fa-github"></i>
-                <span>Github</span>
-            </a>
-            <a href="https://www.linkedin.com/in/abdellah-ayad/" target="_blank">
-                <i class="fa-brands fa-linkedin-in"></i>
-                <span>LinkedIn</span>
-            </a>
-            <a href="ayadabdellah08@gmail.com" target="_blank">
-                <i class="fa-solid fa-envelope"></i>
-                <span>Email</span>
-            </a>
+        <div class="my-auto grid items-center gap-x-12 gap-y-12 py-12 lg:grid-cols-[1fr_25rem]">
+          <h1 id="title" class="text-[16vw] leading-[0.98] font-bold tracking-[-0.02em] uppercase lg:text-[min(9.2vw,7.6rem)]"><span>Abdellah</span><br><span>Ayad</span></h1>
+          <img src="portrait.png" width="387" height="460" alt="Portrait of Abdellah Ayad" class="portrait aspect-square w-full max-w-sm justify-self-center object-contain object-bottom lg:max-w-none lg:object-left-bottom">
         </div>
-    </nav>
+        <p class="max-w-md text-lg text-white/75">I build things from scratch to see how they work, from a Unix shell to full-stack web apps.</p>
+        <div class="pointer-events-auto mt-6 flex w-fit flex-wrap gap-3">
+          <a href="#work" class="btn btn-main">Watch my projects</a>
+          <a href="mailto:ayadabdellah08@gmail.com" class="btn">Get in touch</a>
+        </div>
+      </div>
+    </section>
 
-    <main>
-        <section class="iam">
-            <div class="text">
-                <h2>Hi, I'm abdellah</h2>
-                <p>I'm a student at 1337 School and UM6P.
-                    I love programming and solving challenging problems.
-                    My main skills are C, C++, and Web Development.
-                    Welcome to my portfolio where you can see my projects and journey.
-                </p>
-                <div class="links">
-                    <a href="#skills">
-                        <i class="fa-solid fa-code"></i>
-                        <span>Skills</span>
-                    </a>
-                    <a href="#my_project">
-                        <i class="fa-solid fa-diagram-project"></i>
-                        <span>Project</span>
-                    </a>
-                    <a href="#connect">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>Contact</span>
-                    </a>
-                </div>
-            </div>
-            <div class="bla">
-                <img src="imag/aayad.png" alt="aayad">
-            </div>
-        </section>
-        <section id="skills" class="skills">
-            <h2>Skills</h2>
-            <div class="text">
-                I’m constantly learning and improving my skills.
-                My expertise includes programming languages like
-                C and C++, web development technologies, and problem-solving
-                techniques. I enjoy turning ideas into functional projects and
-                exploring new tools and frameworks.
-            </div>
-            <div class="cells">
-                <div class="cell">
-                    <img src="imag/c.png" alt="c language">
-                    <span>C</span>
-                </div>
-                <div class="cell">
-                    <img src="imag/cpp.png" alt="c language">
-                    <span>C++</span>
-                </div>
-                <div class="cell">
-                    <img src="imag/html.png" alt="c language">
-                    <span>HTML</span>
-                </div>
-                <div class="cell">
-                    <img src="imag/linux.png" alt="c language">
-                    <span>LINUX</span>
-                </div>
-            </div>
-        </section>
-        <section id="my_project" class="my_project">
-            <h2 class="title">Projects</h2>
-            <div class="projects">
-                <div class="project">
-                    <h2>Minishell</h2>
-                    <p>Minishell is a simplified implementation of a UNIX shell, built as part of the 42 curriculum.
-                        It supports executing commands, handling pipes, redirections, and environment variables.
-                        The project strengthened my knowledge of process management, system calls, and memory handling.
-                        It was a great challenge that improved my debugging skills and deepened my understanding of how
-                        shells work.
-                        Through this project, I gained solid experience in C programming and low-level system. </p>
-                </div>
-                <div class="project">
-                    <h2>Cub3d</h2>
-                    <p>Cub3D is a 3D game inspired by Wolfenstein 3D, developed as part of the 42 curriculum.
-                        It uses raycasting to render a 3D world from a 2D map, allowing movement and interaction in real
-                        time.
-                        The project improved my understanding of graphics programming, algorithms, and math behind
-                        rendering.
-                        It also strengthened my skills in C, problem solving, and teamwork.
-                        Building Cub3D was a fun challenge that combined creativity with low-level programming.
-                    </p>
-                </div>
-                <div class="project">
-                    <h2>Netpractice</h2>
-                    <p>NetPractice is a networking project focused on configuring and troubleshooting small-scale
-                        networks.
-                        It involves setting up IP addresses, subnetting, and routing to make hosts communicate
-                        correctly.
-                        Through this project, I gained a deeper understanding of networking fundamentals and
-                        problem-solving in practical scenarios.
-                        It helped me strengthen my knowledge of OSI model, IP addressing, and network debugging.
-                        This experience built a solid base for advanced networking and system administration.</p>
-                </div>
-            </div>
-        </section>
-        <section id="connect" class="sec-contact">
-            <h2><span class="highlight">Let's</span> Connect</h2>
-            <div class="group">
-                <div class="text">
-                    Have a project in mind or want to chat about web development? I'd love to hear from you!
-                    <div class="contact-info">
-                        <h3>Phone number</h3>
-                        <p><i class="fa-solid fa-phone"></i> 0649847143</p>
+    <div class="overflow-hidden border-y border-line py-7" aria-hidden="true">
+      <div class="ribbon flex w-max text-4xl tracking-tight whitespace-nowrap md:text-5xl"><ul class="flex"><li class="flex items-center text-white/40">Systems programming<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Full-stack<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">C and C++<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Docker<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">Real-time apps<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Unix<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">Networking<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Team lead<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li></ul><ul class="flex"><li class="flex items-center text-white/40">Systems programming<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Full-stack<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">C and C++<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Docker<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">Real-time apps<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Unix<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-white/40">Networking<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li><li class="flex items-center text-snow">Team lead<svg class="mx-12 size-5 fill-copper" viewBox="0 0 20 20"><path d="M10 0q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10"/></svg></li></ul></div>
+    </div>
 
-                        <h3>Email</h3>
-                        <p><i class="fa-solid fa-envelope"></i> ayadabdellah08@gmail.com</p>
+    <section id="about" class="mx-auto max-w-[76rem] px-5 sm:px-8 py-28 md:py-40">
+      <h2 class="label rule">About</h2>
+      <p id="story" class="mt-8 max-w-5xl text-3xl leading-[1.15] font-medium tracking-[-0.04em] md:text-6xl">I'm Abdellah. I learned to code at 1337, a school with no teachers and no classes. I started with C, then processes, threads and sockets. I like to know what happens <em>underneath,</em> and today I build full-stack apps too. For our final project, I led a team of four.</p>
+      <dl class="mt-20 grid grid-cols-2 gap-px overflow-hidden rounded-[1.75rem] border border-line bg-line lg:grid-cols-4"><div class="flex flex-col-reverse justify-end bg-ink p-7"><dt class="mt-1 text-sm text-haze">projects, each with a video</dt><dd class="text-6xl leading-none tracking-[-0.05em]">14</dd></div><div class="flex flex-col-reverse justify-end bg-ink p-7"><dt class="mt-1 text-sm text-haze">functions in my own C library</dt><dd class="text-6xl leading-none tracking-[-0.05em]">42</dd></div><div class="flex flex-col-reverse justify-end bg-ink p-7"><dt class="mt-1 text-sm text-haze">C++ modules finished</dt><dd class="text-6xl leading-none tracking-[-0.05em]">10</dd></div><div class="flex flex-col-reverse justify-end bg-ink p-7"><dt class="mt-1 text-sm text-haze">people in the team I managed</dt><dd class="text-6xl leading-none tracking-[-0.05em]">4</dd></div></dl>
+    </section>
 
-                        <h3>Location</h3>
-                        <p><i class="fa-solid fa-location-dot"></i></i>khouribga, Morocco</p>
-    
-                    </div>
-                </div>
-                <div>
-                </div>
-                <form>
-                    <label for="name">Name</label>
-                    <input type="text" id="name">
+    <section id="work" class="mx-auto max-w-[76rem] px-5 sm:px-8 pb-28 md:pb-40">
+      <div class="reveal flex flex-wrap items-end justify-between gap-6">
+        <h2 class="text-7xl leading-[0.95] font-medium tracking-[-0.06em] md:text-[6.5rem]">Selected<br><em class="text-copper">work</em></h2>
+        <p class="label">8 highlights out of 14 projects</p>
+      </div>
+      <div id="featured" class="mt-14 space-y-6"></div>
+      <h2 class="label rule mt-28">More projects</h2>
+      <div id="others" class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      <p class="mt-12 text-center"><a href="https://github.com/abdellahayad?tab=repositories" class="btn">See all repositories on GitHub</a></p>
+    </section>
 
-                    <label for="email">Email</label>
-                    <input type="email" id="email">
+    <section id="experience" class="mx-auto max-w-[76rem] px-5 sm:px-8 pb-28 md:pb-36">
+      <h2 class="label rule">Experience and education</h2>
+      <ol class="mt-10 border-t border-line">
+        <li class="reveal grid gap-x-8 gap-y-3 border-b border-line py-9 md:grid-cols-[8rem_1fr_auto] md:items-center">
+          <p class="font-mono text-sm text-haze">Final project</p>
+          <div><h3 class="text-2xl font-medium tracking-tight md:text-3xl">Project Manager, amodoo</h3><p class="mt-1">1337, Morocco</p><p class="mt-2 max-w-xl text-haze">Planning and deadlines for a team of four. I also built the accounts, OAuth and two-factor sign-in.</p></div>
+          <p class="w-fit rounded-full border border-copper/40 px-3 py-1.5 font-mono text-xs text-copper">Team lead</p>
+        </li>
+        <li class="reveal grid gap-x-8 gap-y-3 border-b border-line py-9 md:grid-cols-[8rem_1fr_auto] md:items-center">
+          <p class="font-mono text-sm text-haze">Education</p>
+          <div><h3 class="text-2xl font-medium tracking-tight md:text-3xl">1337 Coding School</h3><p class="mt-1">42 Network, Morocco</p><p class="mt-2 max-w-xl text-haze">Peer-to-peer learning, where every project is reviewed by other students: C and C++, Unix, networks, containers and web.</p></div>
+          <p class="w-fit rounded-full border border-copper/40 px-3 py-1.5 font-mono text-xs text-copper">Software engineering</p>
+        </li>
+        <li class="reveal grid gap-x-8 gap-y-3 border-b border-line py-9 md:grid-cols-[8rem_1fr_auto] md:items-center">
+          <p class="font-mono text-sm text-haze">Apr 2025</p>
+          <div><h3 class="text-2xl font-medium tracking-tight md:text-3xl">GITEX Africa</h3><p class="mt-1">Marrakech, Morocco</p><p class="mt-2 max-w-xl text-haze">Followed what is new in AI, cybersecurity and cloud.</p></div>
+          <p class="w-fit rounded-full border border-copper/40 px-3 py-1.5 font-mono text-xs text-copper">Attended</p>
+        </li>
+      </ol>
+    </section>
 
-                    <label for="message">Message</label>
-                    <textarea id="message" cols="30" rows="10"></textarea>
+    <section class="mx-auto max-w-[76rem] px-5 sm:px-8 pb-28 md:pb-40">
+      <h2 class="label rule">Technical skills</h2>
+      <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3"><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">Languages</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">C</li><li class="tag text-sm">C++</li><li class="tag text-sm">JavaScript</li><li class="tag text-sm">TypeScript</li><li class="tag text-sm">Python</li><li class="tag text-sm">PHP</li><li class="tag text-sm">Bash</li></ul></div><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">Systems</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">Processes</li><li class="tag text-sm">Threads</li><li class="tag text-sm">Signals</li><li class="tag text-sm">Sockets</li><li class="tag text-sm">epoll</li></ul></div><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">Frontend</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">React</li><li class="tag text-sm">Angular</li><li class="tag text-sm">HTML</li><li class="tag text-sm">CSS</li></ul></div><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">Backend</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">Laravel</li><li class="tag text-sm">FastAPI</li><li class="tag text-sm">REST APIs</li><li class="tag text-sm">OAuth 2.0</li></ul></div><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">Databases</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">MySQL</li><li class="tag text-sm">PostgreSQL</li><li class="tag text-sm">MariaDB</li></ul></div><div class="reveal rounded-3xl border border-line bg-panel p-6"><h3 class="text-lg font-medium">DevOps and tools</h3><ul class="mt-4 flex flex-wrap gap-2"><li class="tag text-sm">Docker</li><li class="tag text-sm">Docker Compose</li><li class="tag text-sm">Nginx</li><li class="tag text-sm">Git</li><li class="tag text-sm">Make</li><li class="tag text-sm">Linux</li></ul></div></div>
+    </section>
+  </main>
 
-                    <button type="submit">Send Message</button>
-                </form>
-            </div>
+  <footer id="contact" class="relative">
+    <div class="mx-auto max-w-[76rem] px-5 sm:px-8 relative flex flex-col items-center pt-16 pb-10 text-center">
+      <p class="label">Contact</p>
+      <h2 class="mt-4 text-[17vw] leading-[0.9] font-medium tracking-[-0.06em] lg:text-[11rem]">Let's build<br><em>it.</em></h2>
+      <a href="mailto:ayadabdellah08@gmail.com" class="mt-14 grid size-40 place-items-center rounded-full bg-snow font-medium text-ink transition-transform hover:scale-110 motion-reduce:transition-none">Say hello</a>
+      <ul class="mt-12 flex flex-wrap justify-center gap-3">
+        <li><a href="https://github.com/abdellahayad" class="btn">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/abdellah-ayad/" class="btn">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/abdullaah.ayad/" class="btn">Instagram</a></li>
+      </ul>
+      <button id="copy" type="button" class="mt-4 min-h-11 font-mono text-sm text-haze hover:text-snow">ayadabdellah08@gmail.com <span aria-live="polite" class="max-sm:block">click to copy</span></button>
+      <div class="label mt-24 flex w-full flex-wrap justify-between gap-4 border-t border-line pt-7">
+        <p>&copy; 2026 Abdellah Ayad</p>
+        <a href="#top" class="hover:text-snow">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
 
-        </section>
-    </main>
+  <dialog id="player" aria-labelledby="demo-name" class="m-auto max-h-[92svh] w-[min(72rem,94vw)] max-w-none overflow-y-auto rounded-[2rem] border border-line bg-ink text-snow">
+    <div class="grid lg:grid-cols-[1fr_20rem]">
+      <div id="stage" class="stage relative h-[20rem] overflow-hidden sm:h-[32rem]"></div>
+      <div class="flex flex-col gap-5 border-line bg-panel p-6 max-lg:border-t lg:border-l">
+        <h2 id="demo-name" class="text-3xl font-medium tracking-tight"></h2>
+        <p id="demo-text" class="text-haze"></p>
+        <div id="demo-controls" class="flex flex-wrap gap-2"></div>
+        <p id="demo-status" class="font-mono text-sm text-copper"></p>
+        <form method="dialog" class="mt-auto"><button class="btn">Close</button></form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/projects.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/algorithms.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/demos.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
