@@ -5,17 +5,6 @@
 // play:     optional, the text of the playable version in js/demos.js (the key there is the name here)
 const projects = [
   {
-    name: "lm3alam",
-    area: "Full-stack",
-    kicker: "Find a repair person nearby",
-    caption: "I ask Bouch3ayb, then a plumber comes",
-    repo: "lm3alam",
-    video: "lm3alam",
-    featured: true,
-    tech: ["Angular", "FastAPI", "PostgreSQL", "Docker"],
-    text: "Finds you a repair person in Morocco. You name your price, nearby maalems answer, and you follow the one you pick on the map. A chat assistant answers questions with RAG. A team project.",
-  },
-  {
     name: "amodoo",
     area: "Full-stack",
     kicker: "Plan trips with friends",
@@ -25,6 +14,17 @@ const projects = [
     featured: true,
     tech: ["React", "Laravel", "MySQL", "Docker"],
     text: "A collaborative trip planner: discover trips, invite a crew, share an itinerary and chat in real time. I managed the team of four and built accounts, OAuth and two-factor sign-in.",
+  },
+  {
+    name: "lm3alam",
+    area: "Full-stack",
+    kicker: "Find a repair person nearby",
+    caption: "I ask Bouch3ayb, then a plumber comes",
+    repo: "lm3alam",
+    video: "lm3alam",
+    featured: true,
+    tech: ["Angular", "FastAPI", "PostgreSQL", "Docker"],
+    text: "Finds you a repair person in Morocco. You name your price, nearby maalems answer, and you follow the one you pick on the map. A chat assistant answers questions with RAG. A team project.",
   },
   {
     name: "webserv",
